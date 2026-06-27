@@ -1,0 +1,13 @@
+body{
+    background:#f5f7fa;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+h1{
+    color:#198754;
+}
+
+.btn-success{
+    padding:12px 30px;
+    border-radius:30px;
+}

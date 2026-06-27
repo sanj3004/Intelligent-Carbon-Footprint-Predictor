@@ -1,0 +1,1 @@
+console.log("EcoPredict AI Loaded");
