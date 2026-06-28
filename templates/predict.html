@@ -1,1 +1,254 @@
-<h1>Prediction Page</h1>
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Prediction</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="container mt-5">
+
+<h2>Carbon Footprint Prediction</h2>
+
+<form method="POST">
+
+<div class="mb-3">
+
+    <label class="form-label fw-bold">Role</label>
+
+    <input
+        type="text"
+        name="role"
+        class="form-control"
+        placeholder="Enter your role"
+        required>
+
+    <small class="text-muted">
+        Roles:
+        CEO, Director, Management, Trainer, IT, HR.
+    </small>
+
+</div>
+
+<div class="mb-3">
+
+    <label class="form-label fw-bold">Program</label>
+
+    <input
+        type="text"
+        name="program"
+        class="form-control"
+        placeholder="Enter your program"
+        required>
+
+    <small class="text-muted">
+        Examples:
+        TechSaksham, Code Unnati, SkillsBuild, Skills4Future, SkillSaksham.
+
+    </small>
+
+</div>
+
+<div class="mb-3">
+
+    <label class="form-label fw-bold">Transport Mode</label>
+
+    <input
+        type="text"
+        name="transport_mode"
+        class="form-control"
+        placeholder="Enter transport mode"
+        required>
+
+    <small class="text-muted">
+        Options:
+        Flight, Cab, Taxi, Auto.
+    </small>
+
+</div>
+
+<div class="mb-3">
+
+    <label class="form-label fw-bold">
+
+        Distance Travelled (km)
+
+    </label>
+
+    <input
+        type="number"
+        name="distance_km"
+        class="form-control"
+        min="0"
+        max="1000"
+        step="0.1"
+        placeholder="Example: 25"
+        required>
+
+    <small class="text-muted">
+        Enter a value between 0 and 1000 km.
+    </small>
+
+</div>
+
+<div class="mb-3">
+
+    <label class="form-label fw-bold">
+
+        Travel Energy (kWh)
+
+    </label>
+
+    <input
+        type="number"
+        name="travel_energy_kwh"
+        class="form-control"
+        min="0"
+        max="1000"
+        step="0.1"
+        placeholder="Example: 40"
+        required>
+
+    <small class="text-muted">
+        Recommended range: 0–1000 kWh.
+    </small>
+
+</div>
+
+<div class="mb-3">
+
+    <label class="form-label fw-bold">
+
+        Travel CO₂ (kg)
+
+    </label>
+
+    <input
+        type="number"
+        name="travel_co2_kg"
+        class="form-control"
+        min="0"
+        max="300"
+        step="0.1"
+        placeholder="Example: 12"
+        required>
+
+    <small class="text-muted">
+        Recommended range: 0–300 kg.
+    </small>
+
+</div>
+
+<div class="mb-3">
+
+    <label class="form-label fw-bold">
+
+        Computer Energy (kWh)
+
+    </label>
+
+    <input
+        type="number"
+        name="personal_computer_kwh"
+        class="form-control"
+        min="0"
+        max="300"
+        step="0.1"
+        placeholder="Example: 6"
+        required>
+
+    <small class="text-muted">
+        Recommended range: 0–300 kWh.
+    </small>
+
+</div>
+
+<div class="mb-3">
+
+    <label class="form-label fw-bold">
+
+        Computer CO₂ (kg)
+
+    </label>
+
+    <input
+        type="number"
+        name="personal_computer_co2_kg"
+        class="form-control"
+        min="0"
+        max="300"
+        step="0.1"
+        placeholder="Example: 4"
+        required>
+
+    <small class="text-muted">
+        Recommended range: 0–300 kg.
+    </small>
+
+</div>
+
+<div class="mb-3">
+
+    <label class="form-label fw-bold">
+
+        Students Trained
+
+    </label>
+
+    <input
+        type="number"
+        name="students_trained"
+        class="form-control"
+        min="0"
+        max="100"
+        placeholder="Example: 12"
+        required>
+
+    <small class="text-muted">
+        Enter a value between 0 and 100.
+    </small>
+
+</div>
+
+<div class="mb-3">
+
+    <label class="form-label fw-bold">
+
+        Laboratory Energy (kWh)
+
+    </label>
+
+    <input
+        type="number"
+        name="lab_energy_kwh"
+        class="form-control"
+        min="0"
+        max="600"
+        step="0.1"
+        placeholder="Example: 75"
+        required>
+
+    <small class="text-muted">
+        Recommended range: 0–600 kWh.
+    </small>
+
+</div>
+
+<button class="btn btn-success">
+
+Predict
+
+</button>
+
+</form>
+
+</div>
+
+</body>
+
+</html>

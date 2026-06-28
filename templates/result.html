@@ -1,1 +1,238 @@
-<h1>Prediction Result</h1>
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Carbon Footprint Dashboard</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+
+body{
+
+background:#f4f9f4;
+
+}
+
+.card{
+
+border:none;
+
+border-radius:15px;
+
+}
+
+.progress{
+
+height:25px;
+
+}
+
+pre{
+
+white-space:pre-wrap;
+
+font-family:Arial;
+
+font-size:15px;
+
+}
+
+.footer-btn{
+
+margin-right:15px;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container mt-5 mb-5">
+
+<h1 class="text-center text-success">
+
+🌍 Intelligent Carbon Footprint Predictor
+
+</h1>
+
+<hr>
+
+
+<div class="row mt-4">
+
+<div class="col-md-6">
+
+<div class="card shadow p-4">
+
+<h4>
+
+Estimated Carbon Footprint
+
+</h4>
+
+<h1 class="text-success">
+
+{{ prediction }} kg CO₂/day
+
+</h1>
+
+</div>
+
+</div>
+
+
+<div class="col-md-6">
+
+<div class="card shadow p-4">
+
+<h4>
+
+Emission Status
+
+</h4>
+
+<h2>
+
+<span class="badge bg-{{ color }}">
+
+{{ level }}
+
+</span>
+
+</h2>
+
+</div>
+
+</div>
+
+</div>
+
+
+<div class="card shadow mt-4">
+
+<div class="card-body">
+
+<h4>
+
+Carbon Footprint Level
+
+</h4>
+
+<div class="progress">
+
+<div
+
+class="progress-bar bg-success"
+
+role="progressbar"
+
+style="width: {{ percentage }}%;">
+
+{{ percentage }}%
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+
+<div class="card shadow mt-4">
+
+<div class="card-body">
+
+<h4>
+
+Emission Breakdown
+
+</h4>
+
+<table class="table">
+
+<tr>
+
+<th>Source</th>
+
+<th>Value</th>
+
+</tr>
+
+<tr>
+
+<td>🚗 Transportation</td>
+
+<td>{{ travel }} kg CO₂</td>
+
+</tr>
+
+<tr>
+
+<td>💻 Computer</td>
+
+<td>{{ computer }} kg CO₂</td>
+
+</tr>
+
+<tr>
+
+<td>🏢 Laboratory</td>
+
+<td>{{ lab }} kWh</td>
+
+</tr>
+
+</table>
+
+</div>
+
+</div>
+
+
+<div class="card shadow mt-4">
+
+<div class="card-body">
+
+<h4>
+
+🤖 AI Sustainability Suggestions
+
+</h4>
+
+<pre>
+
+{{ suggestions }}
+
+</pre>
+
+</div>
+
+</div>
+
+
+<div class="text-center mt-4">
+
+<a href="/predict"
+
+class="btn btn-success footer-btn">
+
+Predict Again
+
+</a>
+
+</div>
+
+</div>
+
+</body>
+
+</html>
